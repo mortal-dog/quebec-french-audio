@@ -1,0 +1,74 @@
+{
+  "blob": "audio-zoe.bin",
+  "voiceId": "zoe",
+  "totalBytes": 1387980898,
+  "sha256": "0b50b711469a55a73233e5127f37ad15fd7945eeb3a1ad307177937b7c319a1c",
+  "parts": [
+    {
+      "name": "audio-zoe.bin.000",
+      "bytes": 94371840
+    },
+    {
+      "name": "audio-zoe.bin.001",
+      "bytes": 94371840
+    },
+    {
+      "name": "audio-zoe.bin.002",
+      "bytes": 94371840
+    },
+    {
+      "name": "audio-zoe.bin.003",
+      "bytes": 94371840
+    },
+    {
+      "name": "audio-zoe.bin.004",
+      "bytes": 94371840
+    },
+    {
+      "name": "audio-zoe.bin.005",
+      "bytes": 94371840
+    },
+    {
+      "name": "audio-zoe.bin.006",
+      "bytes": 94371840
+    },
+    {
+      "name": "audio-zoe.bin.007",
+      "bytes": 94371840
+    },
+    {
+      "name": "audio-zoe.bin.008",
+      "bytes": 94371840
+    },
+    {
+      "name": "audio-zoe.bin.009",
+      "bytes": 94371840,
+      "url": "https://mortal-dog.github.io/quebec-french-audio-2/audio/audio-zoe.bin.009"
+    },
+    {
+      "name": "audio-zoe.bin.010",
+      "bytes": 94371840,
+      "url": "https://mortal-dog.github.io/quebec-french-audio-2/audio/audio-zoe.bin.010"
+    },
+    {
+      "name": "audio-zoe.bin.011",
+      "bytes": 94371840,
+      "url": "https://mortal-dog.github.io/quebec-french-audio-2/audio/audio-zoe.bin.011"
+    },
+    {
+      "name": "audio-zoe.bin.012",
+      "bytes": 94371840,
+      "url": "https://mortal-dog.github.io/quebec-french-audio-2/audio/audio-zoe.bin.012"
+    },
+    {
+      "name": "audio-zoe.bin.013",
+      "bytes": 94371840,
+      "url": "https://mortal-dog.github.io/quebec-french-audio-2/audio/audio-zoe.bin.013"
+    },
+    {
+      "name": "audio-zoe.bin.014",
+      "bytes": 66775138,
+      "url": "https://mortal-dog.github.io/quebec-french-audio-2/audio/audio-zoe.bin.014"
+    }
+  ]
+}
