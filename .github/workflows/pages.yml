@@ -20,18 +20,8 @@
 #     370 offline downloads a month. Clip-by-clip playback is ~8 KB and irrelevant here.
 name: Deploy site
 
-# Every push to main, with NO paths filter — and that is deliberate.
-#
-# This repo records work with `pnpm git:squash`, which builds an ORPHAN commit and
-# force-pushes it. The new commit shares no ancestor with the old one, so GitHub has no
-# commit range to compute changed paths from and a `paths:` filter does not match — the
-# 2026-09-14 squash that added site/audio/ pushed cleanly and triggered nothing, and the
-# deploy had to be started by hand. A filter that silently fails on this repo's ONLY way of
-# committing is worse than no filter: the tree is replaced wholesale each time anyway, so
-# there was never much for it to skip.
+# Owner 2026-12-20: deploy only on manual dispatch.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
